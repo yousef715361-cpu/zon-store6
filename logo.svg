@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 190" role="img" aria-label="ZON متجر زون">
+<defs><linearGradient id="zonBlue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#075cf0"/><stop offset="1" stop-color="#20c9ff"/></linearGradient></defs>
+<rect x="24" y="24" width="142" height="142" rx="40" fill="url(#zonBlue)"/>
+<path d="M52 55H138V78L86 112H138V137H52V114L104 80H52Z" fill="#fff"/>
+<text x="190" y="119" font-family="Arial,Tahoma,sans-serif" font-size="88" font-weight="900" letter-spacing="1" fill="#102a56">ZON</text>
+<text x="194" y="151" font-family="Arial,Tahoma,sans-serif" font-size="20" font-weight="700" fill="#6c7b95">متجر زون</text></svg>
